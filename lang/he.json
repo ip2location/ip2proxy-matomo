@@ -1,8 +1,34 @@
 {
     "IP2Proxy": {
+        "Asn": "ASN",
         "City": "עיר",
         "Country": "מדינה",
+        "Device": "מכשיר",
+        "Domain": "דומיין",
+        "DownloadYourBinDatabase": "אפשר להוריד את מסד הנתונים החינמי של IP2Proxy מאתר %1$sIP2Location LITE%2$s. לתוצאות מדויקות יותר, יש להשתמש במסד הנתונים %3$sIP2Proxy Commercial%4$s.<br>יש להעלות את מסד הנתונים מסוג BIN אל <strong>/misc</strong> ולהזין כאן את הנתיב המוחלט.",
+        "FindBelowProxyDetailsReport": "דוח שרתי הפרוקסי של אתמול מופיע למטה.",
+        "Hi": "שלום,",
+        "IP2ProxyBinDatabase": "מסד נתונים BIN של IP2Proxy",
+        "IoApiKey": "מפתח API‏ (ip2location.io)",
+        "Isp": "ספק אינטרנט",
+        "LastVisit": "ביקור אחרון",
+        "LastVisitDuration": "משך הביקור האחרון",
+        "LifeTimeOfCacheForResultsInWeeks": "מספר השבועות שבמהלכם יש לשמור במטמון את התוצאות המוחזרות.",
+        "NoOneVisitedWebsiteYesterday": "לצערנו, אף אחד לא ביקר באתר שלכם אתמול…",
         "NumberOfVisits": "מספר ביוקרים",
-        "Proxy": "פרוקסי"
+        "Proxy": "פרוקסי",
+        "ProxyDetails": "פרטי פרוקסי",
+        "ProxyDetailsReportSubject": "[%1$s] הדוח היומי שלכם / פרטי פרוקסי",
+        "ProxyType": "סוג פרוקסי",
+        "ReferrerName": "שם הגורם המפנה",
+        "ReferrerType": "סוג הגורם המפנה",
+        "Region": "אזור",
+        "SignUpFreeIP2LocationIo": "אפשר להירשם לקבלת 30,000 שאילתות חינם בחודש ב-%1$sIP2Location.io%2$s. אם שדה זה מלא, החיפוש יתבצע באמצעות ה-API.",
+        "SubscribeToEmailReport": "הרשמה לדוחות בדוא\"ל",
+        "ThanksForUsing": "תודה על השימוש בשירות IP2Location.",
+        "Threat": "איום",
+        "Type": "סוג",
+        "UsageType": "סוג שימוש",
+        "WantToReceiveDailyReport": "ברצוני לקבל בדוא\"ל דוחות יומיים עם פרטי שרתי הפרוקסי שביקרו באתרים שלי."
     }
 }
