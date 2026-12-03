@@ -1,8 +1,34 @@
 {
     "IP2Proxy": {
+        "Asn": "ASN",
+        "City": "Város",
         "Country": "Ország",
+        "Device": "Eszköz",
+        "Domain": "Tartomány",
+        "DownloadYourBinDatabase": "Töltse le az ingyenes IP2Proxy-adatbázist az %1$sIP2Location LITE%2$s webhelyéről. A pontosabb eredményekhez használja az %3$sIP2Proxy Commercial%4$s adatbázist.<br>Töltse fel a BIN-adatbázist a <strong>/misc</strong> könyvtárba, és itt adja meg az abszolút elérési útját.",
+        "FindBelowProxyDetailsReport": "Alább találja a tegnapi proxyjelentést.",
+        "Hi": "Üdvözöljük!",
+        "IP2ProxyBinDatabase": "IP2Proxy BIN-adatbázis",
+        "IoApiKey": "API-kulcs (ip2location.io)",
+        "Isp": "Internetszolgáltató (ISP)",
         "LastVisit": "Utolsó látogatás",
+        "LastVisitDuration": "Az utolsó látogatás időtartama",
+        "LifeTimeOfCacheForResultsInWeeks": "A hetek száma, ameddig a visszaadott eredményeket gyorsítótárazni kell.",
+        "NoOneVisitedWebsiteYesterday": "Sajnáljuk, de tegnap senki sem látogatta meg a webhelyét…",
         "NumberOfVisits": "Látogatások száma",
-        "Type": "Típus"
+        "Proxy": "Proxy",
+        "ProxyDetails": "Proxyadatok",
+        "ProxyDetailsReportSubject": "[%1$s] Napi jelentése / Proxyadatok",
+        "ProxyType": "Proxy típusa",
+        "ReferrerName": "Hivatkozó forrás neve",
+        "ReferrerType": "Hivatkozó forrás típusa",
+        "Region": "Régió",
+        "SignUpFreeIP2LocationIo": "Regisztráljon az %1$sIP2Location.io%2$s oldalon havi 30 000 ingyenes lekérdezésért. Ha ez a mező ki van töltve, a lekérdezés az API-n keresztül történik.",
+        "SubscribeToEmailReport": "Feliratkozás az e-mailes jelentésekre",
+        "ThanksForUsing": "Köszönjük, hogy az IP2Location szolgáltatását használja.",
+        "Threat": "Fenyegetés",
+        "Type": "Típus",
+        "UsageType": "Használat típusa",
+        "WantToReceiveDailyReport": "Szeretném e-mailben megkapni a napi jelentéseket a webhelyeimet felkereső proxyk adataival."
     }
 }
