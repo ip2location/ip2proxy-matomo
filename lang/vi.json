@@ -1,11 +1,34 @@
 {
     "IP2Proxy": {
+        "Asn": "ASN",
         "City": "Thành phố",
         "Country": "Quốc gia",
+        "Device": "Thiết bị",
         "Domain": "Tên miền",
+        "DownloadYourBinDatabase": "Tải xuống cơ sở dữ liệu IP2Proxy miễn phí từ trang web %1$sIP2Location LITE%2$s. Để có kết quả chính xác hơn, vui lòng dùng cơ sở dữ liệu %3$sIP2Proxy Commercial%4$s.<br>Tải cơ sở dữ liệu BIN lên <strong>/misc</strong> và nhập đường dẫn tuyệt đối tại đây.",
+        "FindBelowProxyDetailsReport": "Bên dưới là báo cáo proxy cho ngày hôm qua.",
+        "Hi": "Xin chào,",
+        "IP2ProxyBinDatabase": "Cơ sở dữ liệu IP2Proxy BIN",
+        "IoApiKey": "Khóa API (ip2location.io)",
+        "Isp": "ISP",
         "LastVisit": "Lượt truy cập cuối cùng",
+        "LastVisitDuration": "Thời lượng lượt truy cập gần nhất",
+        "LifeTimeOfCacheForResultsInWeeks": "Số tuần cần lưu các kết quả trả về trong bộ nhớ đệm.",
+        "NoOneVisitedWebsiteYesterday": "Rất tiếc, hôm qua không có ai truy cập trang web của bạn…",
         "NumberOfVisits": "Số lượt truy cập",
+        "Proxy": "Proxy",
+        "ProxyDetails": "Chi tiết proxy",
+        "ProxyDetailsReportSubject": "[%1$s] Báo cáo hằng ngày của bạn / Chi tiết proxy",
+        "ProxyType": "Loại proxy",
+        "ReferrerName": "Tên nguồn giới thiệu",
+        "ReferrerType": "Loại nguồn giới thiệu",
         "Region": "Vùng",
-        "Type": "Kiểu"
+        "SignUpFreeIP2LocationIo": "Đăng ký miễn phí 30,000 truy vấn mỗi tháng tại %1$sIP2Location.io%2$s. Việc tra cứu sẽ sử dụng API nếu trường này được điền.",
+        "SubscribeToEmailReport": "Đăng ký nhận báo cáo qua email",
+        "ThanksForUsing": "Cảm ơn bạn đã sử dụng dịch vụ IP2Location.",
+        "Threat": "Mối đe dọa",
+        "Type": "Kiểu",
+        "UsageType": "Loại sử dụng",
+        "WantToReceiveDailyReport": "Tôi muốn nhận báo cáo hằng ngày qua email với thông tin chi tiết về các proxy đã truy cập trang web của tôi."
     }
 }
