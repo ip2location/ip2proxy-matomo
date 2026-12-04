@@ -1,10 +1,34 @@
 {
     "IP2Proxy": {
+        "Asn": "ASN",
         "City": "المدينة",
         "Country": "الدولة",
         "Device": "الجهاز",
+        "Domain": "النطاق",
+        "DownloadYourBinDatabase": "نزّل قاعدة بيانات IP2Proxy المجانية من موقع %1$sIP2Location LITE%2$s. للحصول على نتائج أدق، يُرجى استخدام قاعدة بيانات %3$sIP2Proxy Commercial%4$s.<br>ارفع قاعدة بيانات BIN إلى <strong>/misc</strong> وأدخل المسار المطلق هنا.",
+        "FindBelowProxyDetailsReport": "ستجد أدناه تقرير الوكلاء ليوم أمس.",
+        "Hi": "مرحبًا،",
+        "IP2ProxyBinDatabase": "قاعدة بيانات IP2Proxy BIN",
+        "IoApiKey": "مفتاح API (ip2location.io)",
         "Isp": "م.خ.إ.",
+        "LastVisit": "آخر زيارة",
+        "LastVisitDuration": "مدة آخر زيارة",
+        "LifeTimeOfCacheForResultsInWeeks": "عدد الأسابيع التي يجب خلالها تخزين النتائج المُعادة مؤقتًا.",
+        "NoOneVisitedWebsiteYesterday": "نأسف، لكن لم يزر أحد موقعك أمس…",
         "NumberOfVisits": "عدد الزيارات",
-        "Type": "النوع"
+        "Proxy": "الوكيل",
+        "ProxyDetails": "تفاصيل الوكيل",
+        "ProxyDetailsReportSubject": "[%1$s] تقريرك اليومي / تفاصيل الوكيل",
+        "ProxyType": "نوع الوكيل",
+        "ReferrerName": "اسم المُحيل",
+        "ReferrerType": "نوع المُحيل",
+        "Region": "المنطقة",
+        "SignUpFreeIP2LocationIo": "سجّل للحصول على 30,000 استعلام مجاني شهريًا لدى %1$sIP2Location.io%2$s. سيُجرى البحث عبر واجهة برمجة التطبيقات إذا تمت تعبئة هذا الحقل.",
+        "SubscribeToEmailReport": "الاشتراك في التقارير عبر البريد الإلكتروني",
+        "ThanksForUsing": "شكرًا لاستخدام خدمة IP2Location.",
+        "Threat": "التهديد",
+        "Type": "النوع",
+        "UsageType": "نوع الاستخدام",
+        "WantToReceiveDailyReport": "أريد تلقّي التقارير اليومية عبر البريد الإلكتروني مع تفاصيل الوكلاء المستخدمة لزيارة مواقعي."
     }
 }
