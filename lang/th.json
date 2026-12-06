@@ -1,10 +1,34 @@
 {
     "IP2Proxy": {
+        "Asn": "ASN",
         "City": "เมือง",
         "Country": "ประเทศ",
+        "Device": "อุปกรณ์",
         "Domain": "โดเมน",
+        "DownloadYourBinDatabase": "ดาวน์โหลดฐานข้อมูล IP2Proxy ฟรีจากเว็บไซต์ %1$sIP2Location LITE%2$s หากต้องการผลลัพธ์ที่แม่นยำยิ่งขึ้น โปรดใช้ฐานข้อมูล %3$sIP2Proxy Commercial%4$s<br>อัปโหลดฐานข้อมูล BIN ไปที่ <strong>/misc</strong> แล้วป้อนพาธแบบเต็มที่นี่",
+        "FindBelowProxyDetailsReport": "ด้านล่างนี้คือรายงานพร็อกซีสำหรับเมื่อวาน",
+        "Hi": "สวัสดี,",
+        "IP2ProxyBinDatabase": "ฐานข้อมูล BIN ของ IP2Proxy",
+        "IoApiKey": "คีย์ API (ip2location.io)",
+        "Isp": "ISP",
+        "LastVisit": "การเข้าชมล่าสุด",
+        "LastVisitDuration": "ระยะเวลาการเข้าชมล่าสุด",
+        "LifeTimeOfCacheForResultsInWeeks": "จำนวนสัปดาห์ที่ต้องแคชผลลัพธ์ที่ได้รับ",
+        "NoOneVisitedWebsiteYesterday": "ขออภัย ไม่มีผู้เข้าชมเว็บไซต์ของคุณเมื่อวาน…",
         "NumberOfVisits": "จำนวนการเข้าชม",
+        "Proxy": "พร็อกซี",
+        "ProxyDetails": "รายละเอียดพร็อกซี",
+        "ProxyDetailsReportSubject": "[%1$s] รายงานประจำวันของคุณ / รายละเอียดพร็อกซี",
+        "ProxyType": "ประเภทพร็อกซี",
+        "ReferrerName": "ชื่อแหล่งอ้างอิง",
+        "ReferrerType": "ประเภทแหล่งอ้างอิง",
         "Region": "ภูมิภาค",
-        "Type": "รูปแบบ"
+        "SignUpFreeIP2LocationIo": "สมัครใช้งานฟรี 30,000 การค้นหาต่อเดือนที่ %1$sIP2Location.io%2$s หากกรอกฟิลด์นี้ ระบบจะค้นหาผ่าน API",
+        "SubscribeToEmailReport": "สมัครรับรายงานทางอีเมล",
+        "ThanksForUsing": "ขอบคุณที่ใช้บริการ IP2Location",
+        "Threat": "ภัยคุกคาม",
+        "Type": "รูปแบบ",
+        "UsageType": "ประเภทการใช้งาน",
+        "WantToReceiveDailyReport": "ฉันต้องการรับรายงานประจำวันทางอีเมล พร้อมรายละเอียดพร็อกซีที่เข้าชมเว็บไซต์ของฉัน"
     }
 }
