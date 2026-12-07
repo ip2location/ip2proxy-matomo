@@ -1,12 +1,34 @@
 {
     "IP2Proxy": {
+        "Asn": "ASN",
         "City": "Linn",
         "Country": "Riik",
         "Device": "Seade",
         "Domain": "Domeen",
+        "DownloadYourBinDatabase": "Laadi oma tasuta IP2Proxy andmebaas alla veebilehelt %1$sIP2Location LITE%2$s. Täpsemate tulemuste saamiseks kasuta andmebaasi %3$sIP2Proxy Commercial%4$s.<br>Laadi BIN-andmebaas üles kausta <strong>/misc</strong> ja sisesta siia selle absoluutne tee.",
+        "FindBelowProxyDetailsReport": "Altpoolt leiad eilse puhverserveri aruande.",
+        "Hi": "Tere,",
+        "IP2ProxyBinDatabase": "IP2Proxy BIN-andmebaas",
+        "IoApiKey": "API võti (ip2location.io)",
+        "Isp": "ISP",
         "LastVisit": "Viimane külastus",
+        "LastVisitDuration": "Viimase külastuse kestus",
+        "LifeTimeOfCacheForResultsInWeeks": "Nädalate arv, mille jooksul tuleb tagastatud tulemusi vahemälus hoida.",
+        "NoOneVisitedWebsiteYesterday": "Vabandame, kuid keegi ei külastanud eile sinu veebilehte…",
         "NumberOfVisits": "Külastuste arv",
+        "Proxy": "Puhverserver",
+        "ProxyDetails": "Puhverserveri üksikasjad",
+        "ProxyDetailsReportSubject": "[%1$s] Sinu igapäevane aruanne / Puhverserveri üksikasjad",
+        "ProxyType": "Puhverserveri tüüp",
+        "ReferrerName": "Viitaja nimi",
+        "ReferrerType": "Viitaja tüüp",
         "Region": "Regioon",
-        "Type": "Tüüp"
+        "SignUpFreeIP2LocationIo": "Registreeru teenuses %1$sIP2Location.io%2$s, et saada tasuta 30 000 päringut kuus. Kui see väli on täidetud, tehakse otsing API kaudu.",
+        "SubscribeToEmailReport": "Telli e-posti aruanded",
+        "ThanksForUsing": "Täname, et kasutad IP2Locationi teenust.",
+        "Threat": "Oht",
+        "Type": "Tüüp",
+        "UsageType": "Kasutuse tüüp",
+        "WantToReceiveDailyReport": "Soovin saada iga päev e-postiga aruandeid minu veebilehti külastanud puhverserverite üksikasjadega."
     }
 }
