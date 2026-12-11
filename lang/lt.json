@@ -1,13 +1,34 @@
 {
     "IP2Proxy": {
+        "Asn": "ASN",
         "City": "Miestas",
         "Country": "Šalis",
         "Device": "Įrenginys",
+        "Domain": "Domenas",
+        "DownloadYourBinDatabase": "Atsisiųskite nemokamą IP2Proxy duomenų bazę iš %1$sIP2Location LITE%2$s svetainės. Norėdami tikslesnių rezultatų, naudokite %3$sIP2Proxy Commercial%4$s duomenų bazę.<br>Įkelkite BIN duomenų bazę į <strong>/misc</strong> ir čia įveskite absoliutųjį kelią.",
+        "FindBelowProxyDetailsReport": "Toliau pateikiama vakarykštė įgaliotųjų serverių ataskaita.",
         "Hi": "Labas",
+        "IP2ProxyBinDatabase": "IP2Proxy BIN duomenų bazė",
+        "IoApiKey": "API raktas (ip2location.io)",
+        "Isp": "Interneto paslaugų teikėjas (ISP)",
         "LastVisit": "Paskutinis apsilankymas",
+        "LastVisitDuration": "Paskutinio apsilankymo trukmė",
+        "LifeTimeOfCacheForResultsInWeeks": "Savaičių skaičius, kurį gauti rezultatai turi būti saugomi podėlyje.",
+        "NoOneVisitedWebsiteYesterday": "Deja, vakar jūsų svetainėje niekas nesilankė…",
         "NumberOfVisits": "Apsilankymų kiekis",
         "Proxy": "Tarpininkas",
+        "ProxyDetails": "Įgaliotųjų serverių duomenys",
+        "ProxyDetailsReportSubject": "[%1$s] Jūsų kasdienė ataskaita / Įgaliotųjų serverių duomenys",
+        "ProxyType": "Įgaliotojo serverio tipas",
+        "ReferrerName": "Šaltinio pavadinimas",
+        "ReferrerType": "Šaltinio tipas",
         "Region": "Regionas",
-        "Type": "Tipas"
+        "SignUpFreeIP2LocationIo": "Užsiregistruokite %1$sIP2Location.io%2$s ir gaukite 30 000 nemokamų užklausų per mėnesį. Jei šis laukas užpildytas, užklausoms bus naudojama API.",
+        "SubscribeToEmailReport": "Prenumeruoti ataskaitas el. paštu",
+        "ThanksForUsing": "Dėkojame, kad naudojatės IP2Location paslauga.",
+        "Threat": "Grėsmė",
+        "Type": "Tipas",
+        "UsageType": "Naudojimo tipas",
+        "WantToReceiveDailyReport": "Noriu el. paštu gauti kasdienes ataskaitas su mano svetainėse apsilankiusių įgaliotųjų serverių duomenimis."
     }
 }
