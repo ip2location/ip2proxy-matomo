@@ -1,1 +1,34 @@
-{}
+{
+    "IP2Proxy": {
+        "Asn": "ASN",
+        "City": "Belt",
+        "Country": "Pajjiż",
+        "Device": "Apparat",
+        "Domain": "Dominju",
+        "DownloadYourBinDatabase": "Niżżel id-database IP2Proxy b'xejn mis-sit web %1$sIP2Location LITE%2$s. Għal riżultati aktar preċiżi, jekk jogħġbok uża d-database %3$sIP2Proxy Commercial%4$s.<br>Tella' d-database BIN f'<strong>/misc</strong> u daħħal il-mogħdija assoluta hawnhekk.",
+        "FindBelowProxyDetailsReport": "Hawn taħt issib ir-Rapport tal-Proxy tal-bieraħ.",
+        "Hi": "Bongu,",
+        "IP2ProxyBinDatabase": "Database BIN ta' IP2Proxy",
+        "IoApiKey": "Ċavetta tal-API (ip2location.io)",
+        "Isp": "ISP",
+        "LastVisit": "L-aħħar żjara",
+        "LastVisitDuration": "Tul tal-aħħar żjara",
+        "LifeTimeOfCacheForResultsInWeeks": "Numru ta' ġimgħat li matulhom ir-riżultati mogħtija għandhom jinżammu fil-cache.",
+        "NoOneVisitedWebsiteYesterday": "Jiddispjaċina, iżda ħadd ma żar is-sit web tiegħek il-bieraħ…",
+        "NumberOfVisits": "Numru ta' żjarat",
+        "Proxy": "Proxy",
+        "ProxyDetails": "Dettalji tal-Proxy",
+        "ProxyDetailsReportSubject": "[%1$s] Ir-rapport ta' kuljum tiegħek / Dettalji tal-Proxy",
+        "ProxyType": "Tip ta' Proxy",
+        "ReferrerName": "Isem tar-referent",
+        "ReferrerType": "Tip ta' referent",
+        "Region": "Reġjun",
+        "SignUpFreeIP2LocationIo": "Irreġistra għal 30,000 query b'xejn fix-xahar fuq %1$sIP2Location.io%2$s. Jekk dan il-qasam jimtela, it-tfittxija ssir bl-API.",
+        "SubscribeToEmailReport": "Abbona għar-rapporti bl-email",
+        "ThanksForUsing": "Grazzi talli qed tuża s-servizz ta' IP2Location.",
+        "Threat": "Theddida",
+        "Type": "Tip",
+        "UsageType": "Tip ta' Użu",
+        "WantToReceiveDailyReport": "Nixtieq nirċievi r-rapporti ta' kuljum bl-email bid-dettalji tal-proxies li żaru s-siti web tiegħi."
+    }
+}
