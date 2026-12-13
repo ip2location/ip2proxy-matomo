@@ -1,8 +1,34 @@
 {
     "IP2Proxy": {
+        "Asn": "ASN",
+        "City": "Pilsēta",
         "Country": "Valsts",
+        "Device": "Ierīce",
+        "Domain": "Domēns",
+        "DownloadYourBinDatabase": "Lejupielādējiet bezmaksas IP2Proxy datubāzi no %1$sIP2Location LITE%2$s vietnes. Precīzākiem rezultātiem izmantojiet %3$sIP2Proxy Commercial%4$s datubāzi.<br>Augšupielādējiet BIN datubāzi mapē <strong>/misc</strong> un šeit ievadiet absolūto ceļu.",
+        "FindBelowProxyDetailsReport": "Tālāk atradīsiet vakardienas starpniekserveru pārskatu.",
+        "Hi": "Sveiki,",
+        "IP2ProxyBinDatabase": "IP2Proxy BIN datubāze",
+        "IoApiKey": "API atslēga (ip2location.io)",
         "Isp": "interneta pakalpojumu sniedzējs",
+        "LastVisit": "Pēdējais apmeklējums",
+        "LastVisitDuration": "Pēdējā apmeklējuma ilgums",
+        "LifeTimeOfCacheForResultsInWeeks": "Nedēļu skaits, kuru laikā atgrieztie rezultāti jāglabā kešatmiņā.",
+        "NoOneVisitedWebsiteYesterday": "Diemžēl vakar neviens neapmeklēja jūsu vietni…",
         "NumberOfVisits": "Apmeklējumu skaits",
-        "Type": "Tips"
+        "Proxy": "Starpniekserveris",
+        "ProxyDetails": "Informācija par starpniekserveri",
+        "ProxyDetailsReportSubject": "[%1$s] Jūsu ikdienas pārskats / Informācija par starpniekserveri",
+        "ProxyType": "Starpniekservera tips",
+        "ReferrerName": "Referera nosaukums",
+        "ReferrerType": "Referera tips",
+        "Region": "Reģions",
+        "SignUpFreeIP2LocationIo": "Reģistrējieties %1$sIP2Location.io%2$s, lai bez maksas veiktu 30 000 vaicājumu mēnesī. Ja šis lauks ir aizpildīts, uzmeklēšanai tiks izmantots API.",
+        "SubscribeToEmailReport": "Abonēt e-pasta pārskatus",
+        "ThanksForUsing": "Paldies, ka izmantojat IP2Location pakalpojumu.",
+        "Threat": "Apdraudējums",
+        "Type": "Tips",
+        "UsageType": "Izmantošanas veids",
+        "WantToReceiveDailyReport": "Vēlos katru dienu pa e-pastu saņemt pārskatus ar informāciju par starpniekserveriem, no kuriem apmeklētas manas vietnes."
     }
 }

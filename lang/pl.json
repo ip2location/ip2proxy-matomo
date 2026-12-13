@@ -1,13 +1,34 @@
 {
     "IP2Proxy": {
+        "Asn": "ASN",
         "City": "Miasto",
         "Country": "Kraj",
         "Device": "Urządzenie",
         "Domain": "Domena",
+        "DownloadYourBinDatabase": "Pobierz bezpłatną bazę danych IP2Proxy z serwisu %1$sIP2Location LITE%2$s. Aby uzyskać dokładniejsze wyniki, użyj bazy danych %3$sIP2Proxy Commercial%4$s.<br>Prześlij bazę danych BIN do <strong>/misc</strong> i wprowadź tutaj ścieżkę bezwzględną.",
+        "FindBelowProxyDetailsReport": "Poniżej znajdziesz raport proxy za wczoraj.",
+        "Hi": "Cześć,",
+        "IP2ProxyBinDatabase": "Baza danych BIN IP2Proxy",
+        "IoApiKey": "Klucz API (ip2location.io)",
         "Isp": "ISP",
         "LastVisit": "Ostatnia wizyta",
+        "LastVisitDuration": "Czas trwania ostatniej wizyty",
+        "LifeTimeOfCacheForResultsInWeeks": "Liczba tygodni, przez które zwrócone wyniki muszą być przechowywane w pamięci podręcznej.",
+        "NoOneVisitedWebsiteYesterday": "Niestety wczoraj nikt nie odwiedził Twojego serwisu…",
         "NumberOfVisits": "Ilość odwiedzin",
+        "Proxy": "Proxy",
+        "ProxyDetails": "Szczegóły proxy",
+        "ProxyDetailsReportSubject": "[%1$s] Twój codzienny raport / Szczegóły proxy",
+        "ProxyType": "Typ proxy",
+        "ReferrerName": "Nazwa źródła odwiedzin",
+        "ReferrerType": "Typ źródła odwiedzin",
         "Region": "Region",
-        "Type": "Typ"
+        "SignUpFreeIP2LocationIo": "Zarejestruj się w %1$sIP2Location.io%2$s, aby uzyskać bezpłatnie 30 000 zapytań miesięcznie. Jeśli to pole jest wypełnione, wyszukiwanie będzie wykonywane przez API.",
+        "SubscribeToEmailReport": "Subskrybuj raporty e-mail",
+        "ThanksForUsing": "Dziękujemy za korzystanie z usługi IP2Location.",
+        "Threat": "Zagrożenie",
+        "Type": "Typ",
+        "UsageType": "Typ użytkowania",
+        "WantToReceiveDailyReport": "Chcę codziennie otrzymywać e-mailem raporty ze szczegółami serwerów proxy, z których odwiedzano moje serwisy."
     }
 }
