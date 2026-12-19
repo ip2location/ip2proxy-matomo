@@ -1,9 +1,34 @@
 {
     "IP2Proxy": {
+        "Asn": "ASN",
         "City": "Mesto",
         "Country": "Krajina",
+        "Device": "Zariadenie",
+        "Domain": "Doména",
+        "DownloadYourBinDatabase": "Stiahnite si bezplatnú databázu IP2Proxy z webu %1$sIP2Location LITE%2$s. Pre presnejšie výsledky použite databázu %3$sIP2Proxy Commercial%4$s.<br>Nahrajte databázu BIN do priečinka <strong>/misc</strong> a sem zadajte absolútnu cestu.",
+        "FindBelowProxyDetailsReport": "Nižšie nájdete včerajší report proxy serverov.",
+        "Hi": "Dobrý deň,",
+        "IP2ProxyBinDatabase": "Databáza IP2Proxy BIN",
+        "IoApiKey": "Kľúč API (ip2location.io)",
+        "Isp": "Poskytovateľ internetových služieb",
         "LastVisit": "Posledná návšteva",
+        "LastVisitDuration": "Trvanie poslednej návštevy",
+        "LifeTimeOfCacheForResultsInWeeks": "Počet týždňov, počas ktorých sa majú vrátené výsledky uchovávať vo vyrovnávacej pamäti.",
+        "NoOneVisitedWebsiteYesterday": "Váš web včera nikto nenavštívil…",
         "NumberOfVisits": "Počet návštev",
-        "Type": "Typ"
+        "Proxy": "Proxy server",
+        "ProxyDetails": "Podrobnosti o proxy serveroch",
+        "ProxyDetailsReportSubject": "[%1$s] Váš denný report / Podrobnosti o proxy serveroch",
+        "ProxyType": "Typ proxy servera",
+        "ReferrerName": "Názov odkazujúceho zdroja",
+        "ReferrerType": "Typ odkazujúceho zdroja",
+        "Region": "Región",
+        "SignUpFreeIP2LocationIo": "Zaregistrujte sa na %1$sIP2Location.io%2$s a získajte bezplatne 30 000 požiadaviek mesačne. Ak je toto pole vyplnené, vyhľadávanie sa vykoná prostredníctvom API.",
+        "SubscribeToEmailReport": "Prihlásiť sa na odber e-mailových reportov",
+        "ThanksForUsing": "Ďakujeme, že používate službu IP2Location.",
+        "Threat": "Hrozba",
+        "Type": "Typ",
+        "UsageType": "Typ použitia",
+        "WantToReceiveDailyReport": "Chcem e-mailom dostávať denné reporty s podrobnosťami o proxy serveroch, z ktorých prišli návštevy na moje weby."
     }
 }
