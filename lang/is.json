@@ -1,6 +1,34 @@
 {
     "IP2Proxy": {
+        "Asn": "ASN",
+        "City": "Borg",
         "Country": "Land",
-        "Type": "Tegund"
+        "Device": "Tæki",
+        "Domain": "Lén",
+        "DownloadYourBinDatabase": "Sæktu ókeypis IP2Proxy gagnagrunninn þinn af vef %1$sIP2Location LITE%2$s. Til að fá nákvæmari niðurstöður skaltu nota %3$sIP2Proxy Commercial%4$s gagnagrunninn.<br>Hladdu BIN gagnagrunninum upp í <strong>/misc</strong> og settu algildu slóðina inn hér.",
+        "FindBelowProxyDetailsReport": "Hér fyrir neðan finnurðu skýrsluna um milliþjóna fyrir gærdaginn.",
+        "Hi": "Hæ,",
+        "IP2ProxyBinDatabase": "IP2Proxy BIN gagnagrunnur",
+        "IoApiKey": "API lykill (ip2location.io)",
+        "Isp": "Netþjónustuaðili",
+        "LastVisit": "Síðasta heimsókn",
+        "LastVisitDuration": "Lengd síðustu heimsóknar",
+        "LifeTimeOfCacheForResultsInWeeks": "Fjöldi vikna sem geyma á niðurstöðurnar í skyndiminni.",
+        "NoOneVisitedWebsiteYesterday": "Því miður heimsótti enginn vefinn þinn í gær…",
+        "NumberOfVisits": "Fjöldi heimsókna",
+        "Proxy": "Milliþjónn",
+        "ProxyDetails": "Upplýsingar um milliþjón",
+        "ProxyDetailsReportSubject": "[%1$s] Dagleg skýrsla / Upplýsingar um milliþjóna",
+        "ProxyType": "Tegund milliþjóns",
+        "ReferrerName": "Heiti sendanda",
+        "ReferrerType": "Tegund sendanda",
+        "Region": "Svæði",
+        "SignUpFreeIP2LocationIo": "Skráðu þig ókeypis og fáðu 30.000 fyrirspurnir á mánuði á %1$sIP2Location.io%2$s. Fyrirspurnir fara fram í gegnum API ef þessi reitur er útfylltur.",
+        "SubscribeToEmailReport": "Gerast áskrifandi að tölvupóstskýrslunum",
+        "ThanksForUsing": "Takk fyrir að nota þjónustu IP2Location.",
+        "Threat": "Ógn",
+        "Type": "Tegund",
+        "UsageType": "Notkunartegund",
+        "WantToReceiveDailyReport": "Ég vil fá daglegar skýrslur í tölvupósti með upplýsingum um milliþjónana sem heimsóttu vefina mína."
     }
 }
