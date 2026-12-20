@@ -1,9 +1,34 @@
 {
     "IP2Proxy": {
+        "Asn": "ASN",
         "City": "Mesto",
         "Country": "Država",
+        "Device": "Naprava",
+        "Domain": "Domena",
+        "DownloadYourBinDatabase": "Prenesite brezplačno podatkovno zbirko IP2Proxy s spletnega mesta %1$sIP2Location LITE%2$s. Za natančnejše rezultate uporabite podatkovno zbirko %3$sIP2Proxy Commercial%4$s.<br>Naložite zbirko BIN v <strong>/misc</strong> in tukaj vnesite absolutno pot.",
+        "FindBelowProxyDetailsReport": "Spodaj je poročilo o posredniških strežnikih za včeraj.",
+        "Hi": "Pozdravljeni,",
+        "IP2ProxyBinDatabase": "Podatkovna zbirka IP2Proxy BIN",
+        "IoApiKey": "Ključ API (ip2location.io)",
+        "Isp": "Ponudnik internetnih storitev",
+        "LastVisit": "Zadnji obisk",
+        "LastVisitDuration": "Trajanje zadnjega obiska",
+        "LifeTimeOfCacheForResultsInWeeks": "Število tednov, ko morajo biti vrnjeni rezultati shranjeni v predpomnilniku.",
+        "NoOneVisitedWebsiteYesterday": "Žal včeraj nihče ni obiskal vašega spletnega mesta …",
         "NumberOfVisits": "Število obiskov",
+        "Proxy": "Posredniški strežnik",
+        "ProxyDetails": "Podrobnosti posredniškega strežnika",
+        "ProxyDetailsReportSubject": "[%1$s] Vaše dnevno poročilo / Podrobnosti posredniških strežnikov",
+        "ProxyType": "Tip posredniškega strežnika",
+        "ReferrerName": "Ime napotitelja",
+        "ReferrerType": "Tip napotitelja",
         "Region": "Regija",
-        "Type": "Tip"
+        "SignUpFreeIP2LocationIo": "Registrirajte se na %1$sIP2Location.io%2$s za 30.000 brezplačnih poizvedb na mesec. Če je to polje izpolnjeno, se podatki pridobivajo prek API-ja.",
+        "SubscribeToEmailReport": "Naročite se na e-poštna poročila",
+        "ThanksForUsing": "Hvala, ker uporabljate storitev IP2Location.",
+        "Threat": "Grožnja",
+        "Type": "Tip",
+        "UsageType": "Tip uporabe",
+        "WantToReceiveDailyReport": "Želim po e-pošti prejemati dnevna poročila s podrobnostmi posredniških strežnikov, ki so obiskali moja spletna mesta."
     }
 }
