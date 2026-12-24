@@ -1,7 +1,34 @@
 {
     "IP2Proxy": {
+        "Asn": "ASN",
+        "City": "Cidade",
         "Country": "País",
+        "Device": "Dispositivo",
+        "Domain": "Dominio",
+        "DownloadYourBinDatabase": "Descargue a súa base de datos IP2Proxy de balde desde o sitio web de %1$sIP2Location LITE%2$s. Para obter resultados máis precisos, use a base de datos %3$sIP2Proxy Commercial%4$s.<br>Cargue a base de datos BIN en <strong>/misc</strong> e introduza aquí a ruta absoluta.",
+        "FindBelowProxyDetailsReport": "A continuación atopará o informe de proxies de onte.",
+        "Hi": "Ola:",
+        "IP2ProxyBinDatabase": "Base de datos BIN de IP2Proxy",
+        "IoApiKey": "Clave de API (ip2location.io)",
+        "Isp": "ISP",
+        "LastVisit": "Última visita",
+        "LastVisitDuration": "Duración da última visita",
+        "LifeTimeOfCacheForResultsInWeeks": "Número de semanas durante as que se deben gardar na caché os resultados devoltos.",
+        "NoOneVisitedWebsiteYesterday": "Sentímolo, pero onte ninguén visitou o seu sitio web…",
         "NumberOfVisits": "Número de Visitas",
-        "Region": "Rexión"
+        "Proxy": "Proxy",
+        "ProxyDetails": "Detalles do proxy",
+        "ProxyDetailsReportSubject": "[%1$s] O seu informe diario / Detalles do proxy",
+        "ProxyType": "Tipo de proxy",
+        "ReferrerName": "Nome do referente",
+        "ReferrerType": "Tipo de referente",
+        "Region": "Rexión",
+        "SignUpFreeIP2LocationIo": "Rexístrese para obter de balde 30 000 consultas ao mes en %1$sIP2Location.io%2$s. Se este campo está cuberto, as consultas faranse coa API.",
+        "SubscribeToEmailReport": "Subscribirse aos informes por correo electrónico",
+        "ThanksForUsing": "Grazas por usar o servizo IP2Location.",
+        "Threat": "Ameaza",
+        "Type": "Tipo",
+        "UsageType": "Tipo de uso",
+        "WantToReceiveDailyReport": "Quero recibir por correo electrónico os informes diarios cos detalles dos proxies que visitaron os meus sitios web."
     }
 }
