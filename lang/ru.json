@@ -1,12 +1,34 @@
 {
     "IP2Proxy": {
+        "Asn": "ASN",
         "City": "Город",
         "Country": "Страна",
         "Device": "Устройство",
         "Domain": "Домен",
+        "DownloadYourBinDatabase": "Загрузите бесплатную базу данных IP2Proxy с сайта %1$sIP2Location LITE%2$s. Для более точных результатов используйте базу %3$sIP2Proxy Commercial%4$s.<br>Загрузите базу BIN в <strong>/misc</strong> и укажите здесь абсолютный путь.",
+        "FindBelowProxyDetailsReport": "Ниже приведён отчёт о прокси за вчера.",
+        "Hi": "Здравствуйте,",
+        "IP2ProxyBinDatabase": "База данных IP2Proxy BIN",
+        "IoApiKey": "Ключ API (ip2location.io)",
+        "Isp": "Интернет-провайдер",
         "LastVisit": "Последнее посещение",
+        "LastVisitDuration": "Длительность последнего посещения",
+        "LifeTimeOfCacheForResultsInWeeks": "Количество недель хранения возвращённых результатов в кеше.",
+        "NoOneVisitedWebsiteYesterday": "К сожалению, вчера ваш сайт никто не посетил…",
         "NumberOfVisits": "Количество посещений",
+        "Proxy": "Прокси",
+        "ProxyDetails": "Сведения о прокси",
+        "ProxyDetailsReportSubject": "[%1$s] Ваш ежедневный отчёт / Сведения о прокси",
+        "ProxyType": "Тип прокси",
+        "ReferrerName": "Название источника перехода",
+        "ReferrerType": "Тип источника перехода",
         "Region": "Регион",
-        "Type": "Тип"
+        "SignUpFreeIP2LocationIo": "Зарегистрируйтесь в %1$sIP2Location.io%2$s и получите 30 000 бесплатных запросов в месяц. Если это поле заполнено, поиск выполняется через API.",
+        "SubscribeToEmailReport": "Подписаться на отчёты по электронной почте",
+        "ThanksForUsing": "Спасибо за использование сервиса IP2Location.",
+        "Threat": "Угроза",
+        "Type": "Тип",
+        "UsageType": "Тип использования",
+        "WantToReceiveDailyReport": "Я хочу получать ежедневные отчёты по электронной почте со сведениями о прокси, посещавших мои сайты."
     }
 }

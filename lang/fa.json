@@ -1,13 +1,34 @@
 {
     "IP2Proxy": {
+        "Asn": "ASN",
         "City": "شهر",
         "Country": "کشور",
         "Device": "وسیله",
         "Domain": "دامنه",
+        "DownloadYourBinDatabase": "پایگاه دادهٔ رایگان IP2Proxy خود را از وب‌سایت %1$sIP2Location LITE%2$s دانلود کنید. برای نتایج دقیق‌تر، لطفاً از پایگاه دادهٔ %3$sIP2Proxy Commercial%4$s استفاده کنید.<br>پایگاه دادهٔ BIN را در <strong>/misc</strong> بارگذاری کنید و مسیر مطلق را در اینجا وارد کنید.",
+        "FindBelowProxyDetailsReport": "گزارش پروکسی روز گذشته را در زیر می‌بینید.",
+        "Hi": "سلام،",
+        "IP2ProxyBinDatabase": "پایگاه دادهٔ BIN مربوط به IP2Proxy",
+        "IoApiKey": "کلید API (ip2location.io)",
         "Isp": "آی اس پی",
         "LastVisit": "اخرین بازدید",
+        "LastVisitDuration": "مدت آخرین بازدید",
+        "LifeTimeOfCacheForResultsInWeeks": "تعداد هفته‌هایی که نتایج بازگردانده‌شده باید در حافظهٔ نهان بمانند.",
+        "NoOneVisitedWebsiteYesterday": "متأسفیم، اما دیروز هیچ‌کس از وب‌سایت شما بازدید نکرده است…",
         "NumberOfVisits": "تعداد بازدید ها",
+        "Proxy": "پروکسی",
+        "ProxyDetails": "جزئیات پروکسی",
+        "ProxyDetailsReportSubject": "[%1$s] گزارش روزانهٔ شما / جزئیات پروکسی",
+        "ProxyType": "نوع پروکسی",
+        "ReferrerName": "نام ارجاع‌دهنده",
+        "ReferrerType": "نوع ارجاع‌دهنده",
         "Region": "منطقه",
-        "Type": "نوع"
+        "SignUpFreeIP2LocationIo": "برای 30,000 پرس‌وجوی رایگان در ماه، در %1$sIP2Location.io%2$s ثبت‌نام کنید. اگر این فیلد پر باشد، جست‌وجو از طریق API انجام می‌شود.",
+        "SubscribeToEmailReport": "اشتراک گزارش‌های ایمیلی",
+        "ThanksForUsing": "از استفادهٔ شما از خدمات IP2Location سپاسگزاریم.",
+        "Threat": "تهدید",
+        "Type": "نوع",
+        "UsageType": "نوع کاربرد",
+        "WantToReceiveDailyReport": "می‌خواهم گزارش‌های روزانهٔ جزئیات پروکسی‌هایی را که از وب‌سایت‌هایم بازدید کرده‌اند از طریق ایمیل دریافت کنم."
     }
 }

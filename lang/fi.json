@@ -1,12 +1,34 @@
 {
     "IP2Proxy": {
+        "Asn": "ASN",
         "City": "Kaupunki",
         "Country": "Maa",
         "Device": "Laite",
         "Domain": "Verkkotunnus",
+        "DownloadYourBinDatabase": "Lataa maksuton IP2Proxy-tietokanta %1$sIP2Location LITE%2$s -sivustolta. Tarkempia tuloksia saat %3$sIP2Proxy Commercial%4$s -tietokannalla.<br>Siirrä BIN-tietokanta hakemistoon <strong>/misc</strong> ja anna sen absoluuttinen polku tähän.",
+        "FindBelowProxyDetailsReport": "Alta löydät eilisen välityspalvelinraportin.",
+        "Hi": "Hei,",
+        "IP2ProxyBinDatabase": "IP2Proxy BIN -tietokanta",
+        "IoApiKey": "API-avain (ip2location.io)",
+        "Isp": "Palveluntarjoaja (ISP)",
         "LastVisit": "Edellinen käynti",
+        "LastVisitDuration": "Edellisen käynnin kesto",
+        "LifeTimeOfCacheForResultsInWeeks": "Kuinka monen viikon ajan palautetut tulokset on säilytettävä välimuistissa.",
+        "NoOneVisitedWebsiteYesterday": "Valitettavasti kukaan ei vieraillut verkkosivustollasi eilen…",
         "NumberOfVisits": "Käyntien lukumäärä",
+        "Proxy": "Välityspalvelin (proxy)",
+        "ProxyDetails": "Välityspalvelimen tiedot",
+        "ProxyDetailsReportSubject": "[%1$s] Päivittäinen raporttisi / Välityspalvelimen tiedot",
+        "ProxyType": "Välityspalvelimen tyyppi",
+        "ReferrerName": "Viittaajan nimi",
+        "ReferrerType": "Viittaajan tyyppi",
         "Region": "Alue",
-        "Type": "Tyyppi"
+        "SignUpFreeIP2LocationIo": "Rekisteröidy palveluun %1$sIP2Location.io%2$s, niin saat 30 000 maksutonta kyselyä kuukaudessa. Jos tämä kenttä on täytetty, haut tehdään API:n kautta.",
+        "SubscribeToEmailReport": "Tilaa sähköpostiraportit",
+        "ThanksForUsing": "Kiitos, että käytät IP2Location-palvelua.",
+        "Threat": "Uhka",
+        "Type": "Tyyppi",
+        "UsageType": "Käyttötyyppi",
+        "WantToReceiveDailyReport": "Haluan saada sähköpostitse päivittäiset raportit, joissa on tiedot verkkosivustoillani käyneistä välityspalvelimista."
     }
 }
